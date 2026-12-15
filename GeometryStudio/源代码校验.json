@@ -1,0 +1,33 @@
+{
+  "revision": "R325",
+  "source_sha256": {
+    "geometry_studio/__init__.py": "ef290aa08662c44f3ee986fa201ccf2fd407dcaaf31dead77c9d5c3a2ff58734",
+    "geometry_studio/app.py": "3fd56aa58d522b77ac04ec8286e64aeff3b3d3f9c3b8599ee0836727bcae9bd2",
+    "geometry_studio/candidate_review.py": "22225e7b2998ca973446767c473913aeeb1920504b634e481c502b5e6963b691",
+    "geometry_studio/compact_spiral.py": "69b08889e3c2157aab65e9bd6044c674b10093c58380cb2a6b139b3aefd6548e",
+    "geometry_studio/csg_mesh.py": "560c4efcf3568c35dde6dc603b3d858bc9d748ff560487c26c52921e87f22861",
+    "geometry_studio/document_input.py": "94bfefe9e14ba04c3acab1636c61e0aadcb3ac6092e6045f84a7f81cbf4ec5bb",
+    "geometry_studio/embedded_ocr.py": "1893d2291d344c2a93907515235ccb32e328073cf48e965164ff0fdc4c2380f1",
+    "geometry_studio/exercise_ocr.py": "3eb3bdf57a592a68462091cbd515fef675736fea4337279163a47cefb0e4b858",
+    "geometry_studio/export_model.py": "33599021d30e83b36bdf07f524dea26142a8074620251fd83402096ecfbdc4b9",
+    "geometry_studio/geometry_engine.py": "4ce87ce246f88a0c2cd65ecdbc106986fd210d0643b791595fd2358b6c1bfb4e",
+    "geometry_studio/graph_domain.py": "60a4544ddd6a3af2abd8cdf6c676dae8db95306d30714fd3616f71e6d6ccc36a",
+    "geometry_studio/integral_optical_review.py": "3eb94dc47d353247a180a2307fef00fafc72c67c2853ddee68a8c409b13beefd",
+    "geometry_studio/local_bound_review.py": "6e86416cf7f34785f19ff7f2b5d6f63379654a86d4e62b372285e54c7ac758fb",
+    "geometry_studio/math_parser.py": "5a7ddbd316262c319cd9a98ff205cf42f77d2b5f3cad5bac346226d217c5089e",
+    "geometry_studio/native_view.py": "4f6d7c918072a6412b09997f814777f71eeb0c070e7c03ed033db1586d778a09",
+    "geometry_studio/ocr_exposure.py": "72ccf816044f02791049c7a94c4bb8953c21a86423f87dddcea224c4072c9893",
+    "geometry_studio/packaged_checks.py": "68456936a86d74c0b22052b57595957f9eaee7af0538b1324edab46b338d7cd7",
+    "geometry_studio/parameter_preview.py": "2fd583b21b9b52ab0c861c2f3b7e709daa5df070c4cfd0990112f85e6f58a153",
+    "geometry_studio/polar_domain.py": "250f7342b289d9851f4d489e712a11818be3157b07b45d08bdd51304b234938f",
+    "geometry_studio/problem_parser.py": "618f9f714aba56da71d16717a4b972b477eda0220d6ccfe3c6ae45cba47f660a",
+    "geometry_studio/question_parts.py": "2c427490eb798b647c823c1ea427115849683f09acc5d4ff221937c4f85f112b",
+    "geometry_studio/recognition.py": "d7d68f6d8689589316e2e773830765c2900e6b29d7d0b43b22bd3b4452fd904d",
+    "geometry_studio/region_formula.py": "22979f449903d8599a8f340f188213af2883279f73de130b8d656019b7e526e6",
+    "geometry_studio/spec.py": "b9af99177499dea2be4d70fbc98423d6a711f89f05c41f9baf8e324ada9df0d4",
+    "geometry_studio/text_conversion.py": "948960646141625ada220f740b73acfa6c0d7c15a8ab618442469a53635c1a3c",
+    "geometry_studio/view_bounds.py": "28b4a1d06a5401d333c6eda71250b46698c4801bc7965f688b440e8a74b1f2e2",
+    "run.py": "0088d2f6a7964d46b9fa55dbc8dac12f62f25f8438820843a3060d19d4264d49"
+  },
+  "ocr_manifest_sha256": "051f407f4f19a0b6ed500ea394993afdb27329e7c0ca08329faf22414bf44760"
+}
